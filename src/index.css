@@ -63,3 +63,48 @@ h1,
 h2 {
   margin: 0;
 }
+
+/* ---------- Zajednički elementi (koriste ih svi ekrani) ---------- */
+.muted {
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--tap);
+  padding: 0 18px;
+  background: var(--ink);
+  color: #fff;
+  border: 0;
+  border-radius: var(--radius);
+  text-decoration: none;
+}
+
+.btn-primary:disabled {
+  opacity: 0.4;
+}
+
+.btn-primary.wide {
+  width: 100%;
+  margin-top: 12px;
+}
+
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0 8px;
+  background: none;
+  border: 0;
+  color: var(--ink-soft);
+  text-decoration: underline;
+}
+
+.btn-ghost:disabled {
+  opacity: 0.4;
+  text-decoration: none;
+  cursor: not-allowed;
+}

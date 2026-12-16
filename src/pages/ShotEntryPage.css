@@ -4,19 +4,10 @@
   padding: 24px 16px;
 }
 
-.match-list {
-  padding-left: 18px;
-}
-
 .entry {
   display: flex;
   flex-direction: column;
   min-height: 100dvh;
-}
-
-.muted {
-  color: var(--ink-soft);
-  font-size: 0.875rem;
 }
 
 /* ---------- Zaglavlje ---------- */
@@ -146,33 +137,6 @@
   border-radius: 50%;
   flex: none;
   border: 1px solid rgba(20, 32, 43, 0.25);
-}
-
-.btn-ghost {
-  min-height: 36px;
-  padding: 0 8px;
-  background: none;
-  border: 0;
-  color: var(--ink-soft);
-  text-decoration: underline;
-}
-
-.btn-primary {
-  min-height: var(--tap);
-  padding: 0 18px;
-  background: var(--ink);
-  color: #fff;
-  border: 0;
-  border-radius: var(--radius);
-}
-
-.btn-primary:disabled {
-  opacity: 0.4;
-}
-
-.btn-primary.wide {
-  width: 100%;
-  margin-top: 12px;
 }
 
 /* ---------- Donji panel ---------- */
