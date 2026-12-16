@@ -1,0 +1,334 @@
+.entry-msg {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.match-list {
+  padding-left: 18px;
+}
+
+.entry {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+
+.muted {
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+}
+
+/* ---------- Zaglavlje ---------- */
+.entry-head {
+  background: var(--card);
+  border-bottom: 1px solid var(--line);
+  padding: 8px 12px;
+  display: grid;
+  gap: 6px;
+  padding-top: calc(8px + env(safe-area-inset-top, 0px));
+}
+
+.entry-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.entry-row .title {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.back {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 1.25rem;
+}
+
+.seg {
+  display: flex;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.seg button,
+.toggle {
+  min-height: 40px;
+  padding: 0 12px;
+  background: var(--card);
+  border: 0;
+}
+
+.toggle {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.seg button + button {
+  border-left: 1px solid var(--line);
+}
+
+.seg button.on,
+.toggle.on {
+  background: var(--ink);
+  color: #fff;
+}
+
+.entry-head select {
+  flex: 1;
+  min-width: 0;
+  min-height: 40px;
+  padding: 0 8px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+/* ---------- Teren ---------- */
+.court-wrap {
+  height: 42dvh;
+  padding: 6px 8px;
+  display: flex;
+  justify-content: center;
+}
+
+.court {
+  height: 100%;
+  max-width: 100%;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* ---------- Zadnji šutevi ---------- */
+.recent {
+  padding: 4px 12px 96px;
+}
+
+.recent ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.recent li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.9375rem;
+}
+
+.recent .grow {
+  flex: 1;
+  min-width: 0;
+}
+
+.recent .num {
+  color: var(--ink-soft);
+  font-variant-numeric: tabular-nums;
+}
+
+.dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  flex: none;
+  border: 1px solid rgba(20, 32, 43, 0.25);
+}
+
+.btn-ghost {
+  min-height: 36px;
+  padding: 0 8px;
+  background: none;
+  border: 0;
+  color: var(--ink-soft);
+  text-decoration: underline;
+}
+
+.btn-primary {
+  min-height: var(--tap);
+  padding: 0 18px;
+  background: var(--ink);
+  color: #fff;
+  border: 0;
+  border-radius: var(--radius);
+}
+
+.btn-primary:disabled {
+  opacity: 0.4;
+}
+
+.btn-primary.wide {
+  width: 100%;
+  margin-top: 12px;
+}
+
+/* ---------- Donji panel ---------- */
+.sheet {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  max-height: 54dvh;
+  overflow-y: auto;
+  background: var(--card);
+  border-top: 1px solid var(--line);
+  border-radius: 16px 16px 0 0;
+  box-shadow: 0 -4px 20px rgba(20, 32, 43, 0.16);
+  padding: 10px 12px calc(12px + env(safe-area-inset-bottom, 0px));
+}
+
+.sheet-head {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.sheet-head .muted {
+  flex: 1;
+}
+
+.sheet h2 {
+  margin: 10px 0 6px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+
+.roster {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(52px, 1fr));
+  gap: 6px;
+}
+
+.chip {
+  min-height: 46px;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  padding: 2px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  line-height: 1.1;
+}
+
+.chip b {
+  font-size: 1.125rem;
+}
+
+.chip small {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 0.625rem;
+  color: var(--ink-soft);
+}
+
+.chip.on {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #fff;
+}
+
+.chip.on small {
+  color: #cfd8de;
+}
+
+.addplayer {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.addplayer input {
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.outcomes {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+}
+
+.outcome {
+  min-height: var(--tap);
+  padding: 0 2px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-bottom: 5px solid var(--c);
+  border-radius: 8px;
+  font-size: 0.8125rem;
+}
+
+.outcome.on {
+  background: var(--c);
+  border-color: var(--c);
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.goal-grid {
+  width: min(100%, 260px);
+  aspect-ratio: 3 / 2;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 3px;
+  padding: 3px;
+  border: 3px solid var(--ink);
+  border-bottom: 0;
+}
+
+.goal-cell {
+  background: #e3e9ed;
+  border: 0;
+  border-radius: 4px;
+}
+
+.goal-cell.on {
+  background: var(--ink);
+}
+
+/* ---------- Poruka s mogućnošću poništavanja ---------- */
+.toast {
+  position: fixed;
+  left: 12px;
+  right: 12px;
+  bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px 10px 14px;
+  background: var(--ink);
+  color: #fff;
+  border-radius: 12px;
+}
+
+.toast button {
+  min-height: 40px;
+  padding: 0 14px;
+  background: none;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 8px;
+}
