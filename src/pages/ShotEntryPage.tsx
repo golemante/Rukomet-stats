@@ -216,6 +216,9 @@ function ShotEntry({ match, shots }: { match: Match; shots: Shot[] }) {
           </Link>
           <strong className="title">{match.opponentName}</strong>
           <span className="muted">{shots.length} šuteva</span>
+          <Link to={`/utakmica/${match.id}/analiza`} className="btn-ghost">
+            Analiza
+          </Link>
         </div>
         <div className="entry-row">
           <div className="seg" role="group" aria-label="Poluvrijeme">

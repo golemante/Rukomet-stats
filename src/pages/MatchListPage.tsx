@@ -56,6 +56,9 @@ export default function MatchListPage() {
                   {formatDate(match.date)} · {formatShots(shotCount)}
                 </span>
               </Link>
+              <Link to={`/utakmica/${match.id}/analiza`} className="btn-ghost">
+                Analiza
+              </Link>
               <Link to={`/utakmica/${match.id}/uredi`} className="btn-ghost">
                 Uredi
               </Link>

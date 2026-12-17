@@ -1,0 +1,177 @@
+.analysis {
+  max-width: 720px;
+}
+
+.analysis .page-head {
+  margin-bottom: 4px;
+}
+
+.analysis h2 {
+  margin: 24px 0 8px;
+  font-size: 1.0625rem;
+}
+
+.crumbs {
+  margin-bottom: 14px;
+  font-size: 0.875rem;
+}
+
+/* ---------- Filteri ---------- */
+.filters {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.filters select {
+  min-width: 0;
+  min-height: 44px;
+  padding: 0 8px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.filter-note {
+  margin: 8px 0 0;
+  font-size: 0.875rem;
+  color: var(--ink-soft);
+}
+
+/* ---------- Sažetak ---------- */
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.tile {
+  display: grid;
+  justify-items: center;
+  padding: 10px 4px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.tile b {
+  font-size: 1.5rem;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.tile span {
+  font-size: 0.8125rem;
+  color: var(--ink-soft);
+}
+
+.summary-line {
+  margin: 10px 0 0;
+}
+
+/* ---------- Shot chart ---------- */
+.analysis-court {
+  display: flex;
+  justify-content: center;
+}
+
+.analysis-court .court {
+  height: auto;
+  width: 100%;
+  max-width: 420px;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  font-size: 0.9375rem;
+}
+
+.legend li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.legend .dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 1px solid rgba(20, 32, 43, 0.25);
+}
+
+/* ---------- Tablice ---------- */
+.table-wrap {
+  overflow-x: auto;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.analysis table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+}
+
+.analysis th,
+.analysis td {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.analysis th {
+  font-size: 0.8125rem;
+  color: var(--ink-soft);
+}
+
+.analysis tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.analysis .r {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.analysis tr.none td {
+  color: var(--ink-soft);
+}
+
+/* ---------- Mreža gola ---------- */
+.goal-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+  padding: 4px;
+  max-width: 420px;
+  border: 3px solid var(--ink);
+  border-bottom: 0;
+}
+
+.goal-stat {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 2px;
+  min-height: 72px;
+  padding: 6px 2px;
+  border-radius: 4px;
+  text-align: center;
+  font-size: 0.8125rem;
+}
+
+.goal-stat b {
+  font-size: 0.875rem;
+}
+
+.goal-stat small {
+  color: var(--ink-soft);
+}

@@ -5,11 +5,12 @@ import { OUTCOME_COLORS } from "../lib/labels";
 
 interface Props {
   shots: Shot[];
-  pending: Point | null;
+  pending?: Point | null;
   /** Zrcali lijevo/desno (kad osoba gleda teren s druge strane). */
   mirror: boolean;
   highlightId?: string | null;
-  onPick: (p: Point) => void;
+  /** Bez ovoga je teren samo za gledanje (analiza). */
+  onPick?: (p: Point) => void;
 }
 
 const W = COURT.width;
@@ -33,12 +34,13 @@ function lineAround(r: number): string {
 
 export default function CourtView({
   shots,
-  pending,
+  pending = null,
   mirror,
   highlightId,
   onPick,
 }: Props) {
   function handleClick(e: MouseEvent<SVGSVGElement>) {
+    if (!onPick) return;
     const ctm = e.currentTarget.getScreenCTM();
     if (!ctm) return;
     const pt = new DOMPoint(e.clientX, e.clientY).matrixTransform(
@@ -56,7 +58,11 @@ export default function CourtView({
       viewBox={`-0.5 -1.3 ${W + 1} ${COURT.depth + 1.8}`}
       onClick={handleClick}
       role="img"
-      aria-label="Naša polovica terena. Dodirni mjesto s kojeg je protivnik šutirao."
+      aria-label={
+        onPick
+          ? "Naša polovica terena. Dodirni mjesto s kojeg je protivnik šutirao."
+          : "Naša polovica terena s označenim šutevima protivnika."
+      }
     >
       <rect x={0} y={0} width={W} height={COURT.depth} fill="var(--floor)" />
       <path d={`${lineAround(R6)} Z`} fill="var(--floor-area)" />
